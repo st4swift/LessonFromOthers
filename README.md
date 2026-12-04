@@ -1,6 +1,11 @@
 # ForkFrom 收集他山之石
 
 
+### [Myna](https://github.com/sayyadirfanali/Myna)
+ 
+ A Font: monospace typeface designed for symbol-rich programming
+
+
 ### [Shadowrocket 使用手册](https://github.com/LOWERTOP/Shadowrocket)
 
 ### [左耳朵](https://github.com/haoel/haoel.github.io)
