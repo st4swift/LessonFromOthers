@@ -1,5 +1,8 @@
 # ForkFrom 收集他山之石
 
+
+### [Shadowrocket 使用手册](https://github.com/LOWERTOP/Shadowrocket)
+
 ### [左耳朵](https://github.com/haoel/haoel.github.io)
 
 斯人已去,空悠悠
